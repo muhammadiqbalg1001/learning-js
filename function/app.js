@@ -25,10 +25,19 @@
 // hitungan(10, 20, 5);
 
 // return in function
-function hitungan(a, b, c) {
-    if ( typeof a !== 'number' || typeof b !== 'number' || typeof c !== 'number' ) {
-        return false;
-    }
+// function hitungan(a, b, c) {
+//     if ( typeof a !== 'number' || typeof b !== 'number' || typeof c !== 'number' ) {
+//         return false;
+//     }
 
-    return a / c + b;
+//     return a / c + b;
+// }
+
+let programming = 'javascript';
+
+function typeSafe() {
+    programming = 'typescript';
+    console.log(programming);
 }
+
+typeSafe();
