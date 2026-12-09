@@ -9,8 +9,15 @@
 
 // checkSound();
 
-function fruits(name) {
-    console.log(`ini adalah buah ${name}`)
+// function fruits(name) {
+//     console.log(`ini adalah buah ${name}`)
+// }
+
+// fruits('Apel');
+
+function hitungan(a, b, c) {
+    const total = a + b / c;
+    console.log(total);
 }
 
-fruits('Apel');
+hitungan(10, 20, 5);
