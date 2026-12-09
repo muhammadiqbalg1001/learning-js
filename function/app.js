@@ -15,9 +15,20 @@
 
 // fruits('Apel');
 
-function hitungan(a, b, c) {
-    const total = a + b / c;
-    console.log(total);
-}
 
-hitungan(10, 20, 5);
+// multiple argument and parameter in function
+// function hitungan(a, b, c) {
+//     const total = a + b / c;
+//     console.log(total);
+// }
+
+// hitungan(10, 20, 5);
+
+// return in function
+function hitungan(a, b, c) {
+    if ( typeof a !== 'number' || typeof b !== 'number' || typeof c !== 'number' ) {
+        return false;
+    }
+
+    return a / c + b;
+}
