@@ -47,34 +47,50 @@
 // nothing will happen therefore,
 // block scope does not apply when you use 'var'
 // example code 
-let tinggi = 8;
-if (tinggi > 6) {
-    var lebar = 10;
-}
+// let tinggi = 8;
+// if (tinggi > 6) {
+//     var lebar = 10;
+// }
 
-console.log("lebar in scope if : ", lebar);
+// console.log("lebar in scope if : ", lebar);
 
-for (let index = 0; index < 10; index++) {
-    var lebar = index;
-}
+// for (let index = 0; index < 10; index++) {
+//     var lebar = index;
+// }
 
-console.log("lebar in scope for : ", lebar);
+// console.log("lebar in scope for : ", lebar);
 
 // if you use 'const' and 'let' within a scope,
 // the code will not execute and an error message
 // will be displayed
 // example code 
-let tinggi = 8;
-if (tinggi > 6) {
-    const lebar = 10;
+// let tinggi = 8;
+// if (tinggi > 6) {
+//     const lebar = 10;
+// }
+
+// console.log("tinggi in scope if : ", tinggi);
+// console.log("lebar in scope if : ", lebar);
+
+
+// for (let index = 0; index < 10; index++) {
+//     let lebar = index;
+// }
+
+// console.log("lebar in scope for : ", lebar);
+
+// lexical scope
+// likely, nested scope in nested function
+
+function hiringEmployee() {
+    const employeePositions = 'Programmer';
+
+    function employeeReferences() {
+        let kenalan = `Kenalan dari divisi ${employeePositions} boleh dijadikan masukan refernsi karyawan`;
+        console.log(kenalan);
+    }
+
+    employeeReferences(); 
 }
 
-console.log("tinggi in scope if : ", tinggi);
-console.log("lebar in scope if : ", lebar);
-
-
-for (let index = 0; index < 10; index++) {
-    let lebar = index;
-}
-
-console.log("lebar in scope for : ", lebar);
+console.log(hiringEmployee());
