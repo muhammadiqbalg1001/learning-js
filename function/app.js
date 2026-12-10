@@ -33,11 +33,48 @@
 //     return a / c + b;
 // }
 
-let programming = 'javascript';
+// let programming = 'javascript';
 
-function typeSafe() {
-    programming = 'typescript';
-    console.log(programming);
+// function typeSafe() {
+//     programming = 'typescript';
+//     console.log(programming);
+// }
+
+// typeSafe();
+
+// block scope, the bad habit of using var
+// if you use 'var' within a block scope,
+// nothing will happen therefore,
+// block scope does not apply when you use 'var'
+// example code 
+let tinggi = 8;
+if (tinggi > 6) {
+    var lebar = 10;
 }
 
-typeSafe();
+console.log("lebar in scope if : ", lebar);
+
+for (let index = 0; index < 10; index++) {
+    var lebar = index;
+}
+
+console.log("lebar in scope for : ", lebar);
+
+// if you use 'const' and 'let' within a scope,
+// the code will not execute and an error message
+// will be displayed
+// example code 
+let tinggi = 8;
+if (tinggi > 6) {
+    const lebar = 10;
+}
+
+console.log("tinggi in scope if : ", tinggi);
+console.log("lebar in scope if : ", lebar);
+
+
+for (let index = 0; index < 10; index++) {
+    let lebar = index;
+}
+
+console.log("lebar in scope for : ", lebar);
