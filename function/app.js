@@ -96,8 +96,20 @@
 // console.log(hiringEmployee());
 
 
-const hasilPerpangkatan = function (nilai) {
-    return nilai * nilai;
+// const hasilPerpangkatan = function (nilai) {
+//     return nilai * nilai;
+// }
+
+// console.log(hasilPerpangkatan(5));
+
+function duaKali(func) {
+    func()
+    func()
 }
 
-console.log(hasilPerpangkatan(5));
+function lemparDadu() {
+    const hasil = Math.floor(Math.random() * 6 ) + 1;
+    console.log(hasil)
+}
+
+duaKali(lemparDadu); 
