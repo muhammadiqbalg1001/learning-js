@@ -82,15 +82,22 @@
 // lexical scope
 // likely, nested scope in nested function
 
-function hiringEmployee() {
-    const employeePositions = 'Programmer';
+// function hiringEmployee() {
+//     const employeePositions = 'Programmer';
 
-    function employeeReferences() {
-        let kenalan = `Kenalan dari divisi ${employeePositions} boleh dijadikan masukan refernsi karyawan`;
-        console.log(kenalan);
-    }
+//     function employeeReferences() {
+//         let kenalan = `Kenalan dari divisi ${employeePositions} boleh dijadikan masukan refernsi karyawan`;
+//         console.log(kenalan);
+//     }
 
-    employeeReferences(); 
+//     employeeReferences(); 
+// }
+
+// console.log(hiringEmployee());
+
+
+const hasilPerpangkatan = function (nilai) {
+    return nilai * nilai;
 }
 
-console.log(hiringEmployee());
+console.log(hasilPerpangkatan(5));
