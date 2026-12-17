@@ -230,14 +230,53 @@
 
 // const sum = (a, b) => a + b;
 
-setTimeout(() => {
-    console.log('Hello...');
-}, 5000);
+// setTimeout(() => {
+//     console.log('Hello...');
+// }, 5000);
 
-setTimeout(() => {
-    console.log('Are you there...??');
-}, 10000);
+// setTimeout(() => {
+//     console.log('Are you there...??');
+// }, 10000);
 
-setInterval(() => {
-    console.log('I went go away right now...!');
-}, 10000);
+// setInterval(() => {
+//     console.log('I went go away right now...!');
+// }, 10000);
+
+const number = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+const oddNumber = number.filter(n => {
+    return n % 2 === 1;
+});
+
+const belowNumber = number.filter(n => {
+    return n < 5;
+});
+
+const studentScores = [
+    {
+        name : 'Andy',
+        score : 75,
+    }, 
+    {
+        name : 'Brian',
+        score : 85,
+    },
+    {
+        name : 'Chad',
+        score : 60,
+    },
+    {
+        name : 'Dave',
+        score : 55,
+    },
+];
+
+const goodScore = studentScores.filter((student) => student.score >= 85);
+
+const studentGood = goodScore.map((student) => student.name);
+
+const allPretty = studentScores.filter((student) => student.score < 85 && student.score >= 75)
+                    .map((student) => student.name);
+
+const prettyGoodScore = studentScores.filter((student) => student.score >= 75);
+
+const nameFilter = studentScores.filter((student) => student.name.includes("a"));
