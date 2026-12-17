@@ -212,14 +212,20 @@
 // });
 
 // Arrow Function
-const perpangkatan = (x) => {
-    return x * x;
-};
+// const perpangkatan = (x) => {
+//     return x * x;
+// };
 
-const perkalian = (x, y) => {
-    return x * y;
-};
+// const perkalian = (x, y) => {
+//     return x * y;
+// };
 
-const mathRand = () => {
-    return Math.floor(Math.random() * 1000);
-};
+// const mathRand = () => {
+//     return Math.floor(Math.random() * 1000);
+// };
+
+const mathRand = () => (
+    Math.floor(Math.random() * 1000)
+);
+
+const sum = (a, b) => a + b;
