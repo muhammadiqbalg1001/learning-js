@@ -156,6 +156,42 @@
 //     }
 // });
 
+// const examGrades = [
+//     {
+//         name : 'Andy',
+//         grade : 75,
+//     }, 
+//     {
+//         name : 'Brian',
+//         grade : 85,
+//     },
+//     {
+//         name : 'Cindy',
+//         grade : 80,
+//     },
+//     {
+//         name : 'Dion',
+//         grade : 78,
+//     },
+//     {
+//         name : 'Emmanuel',
+//         grade : 80,
+//     },
+//     {
+//         name : 'Franky',
+//         grade : 82,
+//     },
+// ];
+
+// examGrades.forEach(function(examGrade) {
+//     console.log(`${examGrade.name} have grades ${examGrade.grade}`);
+// });
+
+const number = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+const doubleNumber = number.map(function (num) {
+    return num * 2;
+});
+
 const examGrades = [
     {
         name : 'Andy',
@@ -169,20 +205,8 @@ const examGrades = [
         name : 'Cindy',
         grade : 80,
     },
-    {
-        name : 'Dion',
-        grade : 78,
-    },
-    {
-        name : 'Emmanuel',
-        grade : 80,
-    },
-    {
-        name : 'Franky',
-        grade : 82,
-    },
 ];
 
-examGrades.forEach(function(examGrade) {
-    console.log(`${examGrade.name} have grades ${examGrade.grade}`);
+const studentList = examGrades.map(function (examGrade) {
+    return examGrade.name.toUpperCase();
 });
