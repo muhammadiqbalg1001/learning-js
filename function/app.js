@@ -187,26 +187,39 @@
 //     console.log(`${examGrade.name} have grades ${examGrade.grade}`);
 // });
 
-const number = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-const doubleNumber = number.map(function (num) {
-    return num * 2;
-});
+// const number = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+// const doubleNumber = number.map(function (num) {
+//     return num * 2;
+// });
 
-const examGrades = [
-    {
-        name : 'Andy',
-        grade : 75,
-    }, 
-    {
-        name : 'Brian',
-        grade : 85,
-    },
-    {
-        name : 'Cindy',
-        grade : 80,
-    },
-];
+// const examGrades = [
+//     {
+//         name : 'Andy',
+//         grade : 75,
+//     }, 
+//     {
+//         name : 'Brian',
+//         grade : 85,
+//     },
+//     {
+//         name : 'Cindy',
+//         grade : 80,
+//     },
+// ];
 
-const studentList = examGrades.map(function (examGrade) {
-    return examGrade.name.toUpperCase();
-});
+// const studentList = examGrades.map(function (examGrade) {
+//     return examGrade.name.toUpperCase();
+// });
+
+// Arrow Function
+const perpangkatan = (x) => {
+    return x * x;
+};
+
+const perkalian = (x, y) => {
+    return x * y;
+};
+
+const mathRand = () => {
+    return Math.floor(Math.random() * 1000);
+};
