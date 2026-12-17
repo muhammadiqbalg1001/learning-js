@@ -224,8 +224,20 @@
 //     return Math.floor(Math.random() * 1000);
 // };
 
-const mathRand = () => (
-    Math.floor(Math.random() * 1000)
-);
+// const mathRand = () => (
+//     Math.floor(Math.random() * 1000)
+// );
 
-const sum = (a, b) => a + b;
+// const sum = (a, b) => a + b;
+
+setTimeout(() => {
+    console.log('Hello...');
+}, 5000);
+
+setTimeout(() => {
+    console.log('Are you there...??');
+}, 10000);
+
+setInterval(() => {
+    console.log('I went go away right now...!');
+}, 10000);
