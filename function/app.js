@@ -114,17 +114,27 @@
 
 // duaKali(lemparDadu); 
 
-function hasilnyaAdalahFunction() {
-    const rand = Math.random();
-    if(rand > 0.10) {
-        return function() {
-            console.log('Selamat, angkanya lebih besar');
-        }
-    } else {
-        return function() {
-            console.log('Maaf, mungkin bisa coba lagi');
-        }
+// function hasilnyaAdalahFunction() {
+//     const rand = Math.random();
+//     if(rand > 0.10) {
+//         return function() {
+//             console.log('Selamat, angkanya lebih besar');
+//         }
+//     } else {
+//         return function() {
+//             console.log('Maaf, mungkin bisa coba lagi');
+//         }
+//     }
+// }
+
+// const result = hasilnyaAdalahFunction();
+
+const aboutMe = {
+    name : 'Iqbal',
+    region : 'Indonesia',
+    state : 'Jakarta',
+    enthusiast : 'Web Developer',
+    introduction : function() { // this method, method is function in object
+        return `Hi, i,m ${this.name}, a ${this.enthusiast} programmer, from ${this.state}, ${this.region}`;
     }
 }
-
-const result = hasilnyaAdalahFunction();
