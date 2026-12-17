@@ -139,11 +139,50 @@
 //     }
 // }
 
-function teriak(msg) {
-    try {
-        console.log(msg);
-    } catch (error) {
-        console.log(error);
-        console.log('Silahkan masukkan tipe data string pada argumen teriak()');
-    }
-}
+// function teriak(msg) {
+//     try {
+//         console.log(msg);
+//     } catch (error) {
+//         console.log(error);
+//         console.log('Silahkan masukkan tipe data string pada argumen teriak()');
+//     }
+// }
+
+// const angka = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+// angka.forEach(function (el) {
+//     if (el % 2 === 0) {
+//         console.log(el);
+//     }
+// });
+
+const examGrades = [
+    {
+        name : 'Andy',
+        grade : 75,
+    }, 
+    {
+        name : 'Brian',
+        grade : 85,
+    },
+    {
+        name : 'Cindy',
+        grade : 80,
+    },
+    {
+        name : 'Dion',
+        grade : 78,
+    },
+    {
+        name : 'Emmanuel',
+        grade : 80,
+    },
+    {
+        name : 'Franky',
+        grade : 82,
+    },
+];
+
+examGrades.forEach(function(examGrade) {
+    console.log(`${examGrade.name} have grades ${examGrade.grade}`);
+});
