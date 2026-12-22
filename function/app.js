@@ -308,7 +308,7 @@
 
 // const visitorDetails = {...visitor, ...detail}
 
-const players = ['Andy', 'Brian', 'Chad', 'Dave', 'Evan', 'Frank', 'Giorgio'];
+// const players = ['Andy', 'Brian', 'Chad', 'Dave', 'Evan', 'Frank', 'Giorgio'];
 
 // const winners = (gold, silver, bronze, ...otherPlayers) => {
 //     console.log(`Medali emas diraih : ${gold}`);
@@ -317,4 +317,11 @@ const players = ['Andy', 'Brian', 'Chad', 'Dave', 'Evan', 'Frank', 'Giorgio'];
 //     console.log(`dan pemain lainnya : ${otherPlayers}`);
 // }
 
-const [gold, silver, bronze, ...otherPlayers] = players;
+// const [gold, silver, bronze, ...otherPlayers] = players;
+
+const user = {
+    name: 'Alex',
+    email: 'alex771@email.com',
+}
+
+const {name : nama, email} = user;
