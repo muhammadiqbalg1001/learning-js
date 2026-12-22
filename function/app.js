@@ -287,7 +287,11 @@
 // const words = ['we', 'are', 'here'];
 // const anyFourChar = words.some((word) => word.length === 4);
 
-function greeting(name, msg = 'Selamat Bekerja') {
-    console.log(`${name}, ${msg}`);
-}
- 
+// function greeting(name, msg = 'Selamat Bekerja') {
+//     console.log(`${name}, ${msg}`);
+// }
+
+const number = [1,2,3,4,5];
+const name = ['Andy', 'Brian', 'Chad', 'Dave'];
+
+const merge = [...number, ...name];
