@@ -322,6 +322,34 @@
 const user = {
     name: 'Alex',
     email: 'alex771@email.com',
+    role: 'user',
 }
 
-const {name : nama, email} = user;
+// const {name : nama, email} = user;
+
+const userRole = ({name, role}) => {
+    return `Role dari ${name} adalah ${role}`;
+}
+
+const studentScores = [
+    {
+        name : 'Andy',
+        score : 75,
+    }, 
+    {
+        name : 'Brian',
+        score : 85,
+    },
+    {
+        name : 'Chad',
+        score : 60,
+    },
+    {
+        name : 'Dave',
+        score : 55,
+    },
+];
+
+const student = studentScores.map(({name, score}) => {
+    return `${name} score is ${score}`;
+});
