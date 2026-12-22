@@ -281,9 +281,13 @@
 
 // const nameFilter = studentScores.filter((student) => student.name.includes("a"));
 
-const examScore = [80, 90, 75, 79, 83, 87];
-const isGraduate = examScore.every((score) => score >= 75);
+// const examScore = [80, 90, 75, 79, 83, 87];
+// const isGraduate = examScore.every((score) => score >= 75);
 
-const words = ['we', 'are', 'here'];
-const anyFourChar = words.some((word) => word.length === 4);
+// const words = ['we', 'are', 'here'];
+// const anyFourChar = words.some((word) => word.length === 4);
+
+function greeting(name, msg = 'Selamat Bekerja') {
+    console.log(`${name}, ${msg}`);
+}
  
