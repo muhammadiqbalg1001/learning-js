@@ -310,9 +310,11 @@
 
 const players = ['Andy', 'Brian', 'Chad', 'Dave', 'Evan', 'Frank', 'Giorgio'];
 
-const winners = (gold, silver, bronze, ...otherPlayers) => {
-    console.log(`Medali emas diraih : ${gold}`);
-    console.log(`Medali silver diraih : ${silver}`);
-    console.log(`Medali bronze diraih : ${bronze}`);
-    console.log(`dan pemain lainnya : ${otherPlayers}`);
-}
+// const winners = (gold, silver, bronze, ...otherPlayers) => {
+//     console.log(`Medali emas diraih : ${gold}`);
+//     console.log(`Medali silver diraih : ${silver}`);
+//     console.log(`Medali bronze diraih : ${bronze}`);
+//     console.log(`dan pemain lainnya : ${otherPlayers}`);
+// }
+
+const [gold, silver, bronze, ...otherPlayers] = players;
