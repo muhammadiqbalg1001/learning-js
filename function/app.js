@@ -296,14 +296,23 @@
 
 // const merge = [...number, ...name];
 
-const visitor = {
-    seqNum : 21,
-    name : 'Andy',
-}
+// const visitor = {
+//     seqNum : 21,
+//     name : 'Andy',
+// }
 
-const detail = {
-    purpose : 'Renewing a passport',
-    counter : '31 - Immigration',
-}
+// const detail = {
+//     purpose : 'Renewing a passport',
+//     counter : '31 - Immigration',
+// }
 
-const visitorDetails = {...visitor, ...detail}
+// const visitorDetails = {...visitor, ...detail}
+
+const players = ['Andy', 'Brian', 'Chad', 'Dave', 'Evan', 'Frank', 'Giorgio'];
+
+const winners = (gold, silver, bronze, ...otherPlayers) => {
+    console.log(`Medali emas diraih : ${gold}`);
+    console.log(`Medali silver diraih : ${silver}`);
+    console.log(`Medali bronze diraih : ${bronze}`);
+    console.log(`dan pemain lainnya : ${otherPlayers}`);
+}
