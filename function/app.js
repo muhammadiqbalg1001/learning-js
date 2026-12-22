@@ -291,7 +291,19 @@
 //     console.log(`${name}, ${msg}`);
 // }
 
-const number = [1,2,3,4,5];
-const name = ['Andy', 'Brian', 'Chad', 'Dave'];
+// const number = [1,2,3,4,5];
+// const name = ['Andy', 'Brian', 'Chad', 'Dave'];
 
-const merge = [...number, ...name];
+// const merge = [...number, ...name];
+
+const visitor = {
+    seqNum : 21,
+    name : 'Andy',
+}
+
+const detail = {
+    purpose : 'Renewing a passport',
+    counter : '31 - Immigration',
+}
+
+const visitorDetails = {...visitor, ...detail}
